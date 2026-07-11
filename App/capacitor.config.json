@@ -1,0 +1,10 @@
+{
+	"appId": "com.coachantonioaponte.pitchiq",
+	"appName": "Pitch IQ",
+	"webDir": "www",
+	"ios": {
+		"contentInset": "always",
+		"backgroundColor": "#0A0E13"
+	},
+	"packageClassList": []
+}
